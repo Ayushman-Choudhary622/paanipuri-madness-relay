@@ -1,0 +1,12 @@
+{
+  "name": "paanipuri-madness-relay",
+  "version": "1.0.0",
+  "description": "Zero-dependency WebSocket room-code relay server for Paanipuri Madness by Ayushman Choudhary Productions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
